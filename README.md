@@ -36,7 +36,3 @@ The model is trained on a dataset containing:
 - Stego images (images with embedded messages using various techniques)
 
 ⭐ If you find this project useful, please consider giving it a star!
-
-## Contact
-
-For questions or suggestions, please open an issue or reach out through GitHub.
